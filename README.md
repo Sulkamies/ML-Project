@@ -2,7 +2,7 @@ The PDF file "ML Project" has the detailed description of the project. This proj
 
 validationTrainingMLP.py has the 5-fold cross-validation for the MLP classifier
 
-logistis_regressor.py has the 5-fold cross-validation implementation and the final training algorithm for the linear classifier (trained with logistic regression)
+logistic_regressor.py has the 5-fold cross-validation implementation and the final training algorithm for the linear classifier (trained with logistic regression)
 
 data_split.py has the algorithms for importing the data and performing the train-test and validation set splits
 
